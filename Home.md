@@ -9,7 +9,7 @@ _[ insert short video (<2 min) with project overview here, including how to navi
 ## What you need to get started:
 
 * [3D printers](3D_printing/3D_printers) _[ technical assessment and cost comparison of 3D printers, recommendations depending on investment (time to learn and money) ]_
-* Materials
+* [[Tools & Materials]]
 * General hardware (ie. screws & nuts)
 
 ## Quick-start: choose a device and learn as you go
