@@ -14,9 +14,11 @@ _[ insert short video (<2 min) with project overview here, including how to navi
 
 ## Quick-start: choose a device and learn as you go
 
-_[ INSERT: drop down selections for user input, based on e.g. parameter of interest, budget, skill level, microcontroller (i.e. IoT functions); based on user selection, would suggest a design to start, i.e. user chooses 'nitrate' & '<0' & 'advanced beginner' & 'microcontroller' = Open-source Nitrate testing kit, NECi ]_
-
-_[simpler alternative: matrix with links ]_
+| Parameter | Cost | Skill level required | IoT enabled? |  Recommended device |
+|-----------|------|----------------------|--------------|---------------------|
+| Nitrate   | <$20 device + $3-10 /test   | Low          |  N |  Smartphone-spectrophotometer |
+ 
+_[ alternative to above: drop down selections for user input, based on e.g. parameter of interest, budget, skill level, microcontroller (i.e. IoT functions); based on user selection, would suggest a design to start, i.e. user chooses 'nitrate' & '<0' & 'advanced beginner' & 'microcontroller' = Open-source Nitrate testing kit, NECi ]_
 
 ## Water Quality Parameters 
 _[ page for each parameter providing overview on what it is and indicates, how it can be measured, and what devices/designs are available ]_
