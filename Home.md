@@ -10,7 +10,7 @@ Recommended Starting Equipment:
 
 * [3D printers](Getting_started/3D_printers) _[ technical assessment and cost comparison of 3D printers, recommendations depending on investment (time to learn and money) ]_
 * [Filament](Getting_started/Filament)
-* [Tools & Materials](Getting_started/Tools_&_Materials)
+* [Tools & Materials](Tools_&_Materials)
 * General hardware (ie. screws & nuts)
 
 ## Quick-start: choose a device and learn as you go
